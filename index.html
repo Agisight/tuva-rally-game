@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>Тыва Ралли: Дорога Кочевника | Мөңгүн-Тайга</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏔️</text></svg>">
-    <script type="module" crossorigin src="./assets/index-BBTl11k5.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DpAQQDrp.css">
+    <script type="module" crossorigin src="./assets/index-59yq5xEo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cwyk20NT.css">
   </head>
   <body>
     <!-- 3D Canvas -->
@@ -19,7 +19,7 @@
         <!-- Left: Minimap + Time, Progress & Altitude (compact horizontal card) -->
         <div class="hud-box hud-left-card">
           <div class="minimap-wrap">
-            <canvas id="hud-minimap" width="112" height="112"></canvas>
+            <canvas id="hud-minimap"></canvas>
           </div>
           <div class="hud-left-meta">
             <div class="hud-row-between">
@@ -214,12 +214,11 @@
           </div>
         </div>
 
-        <!-- Compact Route & Driven Trail Preview (hidden via CSS, keeps canvas ref intact) -->
+        <!-- Compact Route & Driven Trail Preview (hidden via CSS) -->
         <div class="overlay-route-wrap">
           <div class="overlay-route-header">
             <span id="overlay-route-title">🗺️ Трасса: Мөңгүн-Тайга</span>
           </div>
-          <canvas id="overlay-route-canvas" width="420" height="140"></canvas>
         </div>
 
         <div class="start-actions-row">
@@ -369,12 +368,12 @@
         <!-- Tab 2: Detailed Stage Route & Driven Path -->
         <div id="pane-stage-map" class="map-pane" style="display: none;">
           <div id="stage-map-subtitle" class="tuva-progress-line" style="margin-bottom: 8px;">Топография спецучастка и пройденный путь</div>
-          <canvas id="full-map-canvas" width="520" height="340"></canvas>
+          <canvas id="full-map-canvas"></canvas>
           <div class="map-modal-legend">
-            <span><i class="leg-dot" style="background:#4ade80"></i>Старт</span>
-            <span><i class="leg-dot" style="background:#7dd3fc"></i>Трасса</span>
-            <span><i class="leg-dot" style="background:#ffd700"></i>Ваш путь</span>
-            <span><i class="leg-dot" style="background:#ef4444"></i>Финиш (Оваа)</span>
+            <span><i class="leg-dot" style="background:#1f9d57"></i>Старт</span>
+            <span><i class="leg-dot" style="background:#fdf8ec"></i>Трасса</span>
+            <span><i class="leg-dot" style="background:#ff9d2e"></i>Ваш путь</span>
+            <span><i class="leg-dot" style="background:#7b56b8"></i>Памятник</span>
           </div>
         </div>
       </div>
